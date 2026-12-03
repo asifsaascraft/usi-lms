@@ -283,7 +283,7 @@ All APIs are organized under the `/api` prefix.
 | Speaker Analytics | `/api` |
 | Support | `/api` |
 | Flyers | `/api` |
-| Faculty Invitations | `/api/faculty-invitations` |
+
 
 **Note:** Individual endpoint paths and HTTP methods are defined in their respective route files.
 
